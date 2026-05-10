@@ -1,0 +1,5 @@
+{
+  "name": "Image Text Editor",
+  "description": "A simple tool to overlay and edit text on a fixed image template.",
+  "requestFramePermissions": []
+}
